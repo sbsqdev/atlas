@@ -34,6 +34,14 @@
   ],
   "rewrites": [
     {
+      "source": "/pr",
+      "destination": "https://pitch-ustoz.vercel.app/pr/"
+    },
+    {
+      "source": "/pr/:path*",
+      "destination": "https://pitch-ustoz.vercel.app/pr/:path*"
+    },
+    {
       "source": "/((?!api/|atlas/|assets/|models/|landing/|materials/|favicon).*)",
       "destination": "/index.html"
     }
