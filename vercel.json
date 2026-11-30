@@ -5,6 +5,13 @@
   "outputDirectory": "dist",
   "redirects": [
     {
+      "source": "/academy/:path+",
+      "destination": "/:path+",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
       "source": "/",
       "has": [
         {
@@ -12,8 +19,7 @@
           "value": "www.fab3d-scan.com"
         }
       ],
-      "destination": "https://pitch-ustoz.vercel.app/pitch/",
-      "permanent": false
+      "destination": "https://pitch-ustoz.vercel.app/hub/"
     },
     {
       "source": "/",
@@ -23,16 +29,16 @@
           "value": "fab3d-scan.com"
         }
       ],
-      "destination": "https://pitch-ustoz.vercel.app/pitch/",
-      "permanent": false
+      "destination": "https://pitch-ustoz.vercel.app/hub/"
     },
     {
-      "source": "/academy/:path+",
-      "destination": "/:path+",
-      "permanent": false
-    }
-  ],
-  "rewrites": [
+      "source": "/hub",
+      "destination": "https://pitch-ustoz.vercel.app/hub/"
+    },
+    {
+      "source": "/hub/:path*",
+      "destination": "https://pitch-ustoz.vercel.app/hub/:path*"
+    },
     {
       "source": "/pr",
       "destination": "https://pitch-ustoz.vercel.app/pr/"
