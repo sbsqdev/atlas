@@ -12,7 +12,7 @@
           "value": "www.fab3d-scan.com"
         }
       ],
-      "destination": "/hub/",
+      "destination": "/hub",
       "permanent": false
     },
     {
@@ -23,7 +23,7 @@
           "value": "fab3d-scan.com"
         }
       ],
-      "destination": "/hub/",
+      "destination": "/hub",
       "permanent": false
     },
     {
@@ -33,6 +33,18 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/hub/",
+      "destination": "https://pitch-ustoz.vercel.app/hub/"
+    },
+    {
+      "source": "/pr/",
+      "destination": "https://pitch-ustoz.vercel.app/pr/"
+    },
+    {
+      "source": "/medtech/",
+      "destination": "https://pitch-ustoz.vercel.app/medtech/"
+    },
     {
       "source": "/hub",
       "destination": "https://pitch-ustoz.vercel.app/hub/"
