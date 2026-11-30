@@ -42,6 +42,14 @@
       "destination": "https://pitch-ustoz.vercel.app/pr/:path*"
     },
     {
+      "source": "/medtech",
+      "destination": "https://pitch-ustoz.vercel.app/medtech/"
+    },
+    {
+      "source": "/medtech/:path*",
+      "destination": "https://pitch-ustoz.vercel.app/medtech/:path*"
+    },
+    {
       "source": "/((?!api/|atlas/|assets/|models/|landing/|materials/|favicon).*)",
       "destination": "/index.html"
     }
